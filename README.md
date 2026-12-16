@@ -106,8 +106,6 @@ python main.py
 On first launch the app automatically creates `database/civicai.db`, the required
 tables, a default **Admin** account, and seeds sample Schemes/Alerts/Events.
 
-**Default Admin login:** User ID `ADMIN001` / Password `admin123`
-(Change this immediately in a real deployment — see `database/db_manager.py::_seed_admin`.)
 
 An Officer account must be created by the Admin from the **Manage Officers** tab
 before an Officer can log in.
